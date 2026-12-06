@@ -40,6 +40,8 @@ My goal is to become a developer who can take an idea from **frontend → backen
 
 <br />
 
+---
+
 <div align="center">
   <img src="banner/code.svg" alt="Kamrul Islam Banner" width="100%" />
 </div>
@@ -109,12 +111,6 @@ My goal is to become a developer who can take an idea from **frontend → backen
 
 </div>
 
----
-
-<br>
-
-
----
 
 ## 🚀 What I Build
 
@@ -125,7 +121,16 @@ My goal is to become a developer who can take an idea from **frontend → backen
 | 🔐 Authentication | Secure authentication, sessions, protected routes |
 | 🗄️ Database | MongoDB, CRUD operations, data modeling |
 
----
+
+## 🌱 My Learning Journey
+
+<div align="center">
+  <img src="banner/roadmap.svg" alt="Kamrul Islam Banner" width="100%" />
+</div>
+
+ *My goal is to become a stronger software developer by understanding how complete applications and systems work.*
+
+ ---
 
 ## 📈 My GitHub Activity
 
@@ -140,21 +145,6 @@ My goal is to become a developer who can take an idea from **frontend → backen
 <img width="80%" src="https://streak-stats.demolab.com/?user=kamrulcode&theme=tokyonight&hide_border=true&background=0D1117" />
 
 </div>
-
----
-
-## 🌱 My Learning Journey
-
-```text
-Frontend Development   ████████████████████
-Backend Development    ████████████████
-Database Management    ███████████████
-Authentication         ██████████████
-Python                 Learning...
-PostgreSQL             Learning...
-```
-
-*My goal is to become a stronger software developer by understanding how complete applications and systems work.*
 
 ---
 
